@@ -1,1 +1,0 @@
-Com amor, Luiz
