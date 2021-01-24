@@ -1,1 +1,4 @@
-Welcome to the SiteAtleticaInterativo wiki!
+# Funcionalidades
+* Login
+* Usuário 
+* Página inicial (dashboard)
